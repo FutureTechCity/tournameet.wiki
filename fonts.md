@@ -7,6 +7,10 @@ Font identification resources:
 * Identifont - http://www.identifont.com/
 * Alternatype - http://alternatype.net/
 
+Free font download sites:
+* Font Squirrel - https://www.fontsquirrel.com
+* dafont - http://www.dafont.com/
+
 ## Logo
 The font is nokio bold (https://www.myfonts.com/fonts/typeunion/nokio/bold/) 48 point.
 
