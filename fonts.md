@@ -12,7 +12,7 @@ Free font download sites:
 * dafont - http://www.dafont.com/
 
 ## Logo
-The font is nokio bold (https://www.myfonts.com/fonts/typeunion/nokio/bold/) 48 point.
+The font is Comfortaa bold (https://www.fontsquirrel.com/fonts/Comfortaa) 36 point.
 
 ## Body text
 The nearest free font is Montserrat-Medium (https://www.fontsquirrel.com/fonts/montserrat)
