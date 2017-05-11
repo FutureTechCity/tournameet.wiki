@@ -2,5 +2,5 @@
 
 ## Design notes
 
-[Typefaces and point sizes|fonts]
-[Colours|colours]
+[[Typefaces and point sizes|fonts]]
+[[Colours|colours]]
