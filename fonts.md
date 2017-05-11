@@ -11,4 +11,4 @@ Font identification resources:
 The font is nokio bold (https://www.myfonts.com/fonts/typeunion/nokio/bold/) 48 point.
 
 ## Body text
-
+The nearest free font is Montserrat-Medium (https://www.fontsquirrel.com/fonts/montserrat)
