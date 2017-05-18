@@ -1,4 +1,4 @@
-Our college screen pixel density is: ~92 dpi
+Our college screen pixel density is ~92 dpi whereas the iPhone is 326 dpi
 
 iPhone screen is ~2.3 inches across which is ~210 pixel at 92 dpi
 iPhone screen is ~4.1 inches high which is ~380 pixels at 92 dpi
