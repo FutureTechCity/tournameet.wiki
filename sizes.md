@@ -6,11 +6,11 @@ iPhone screen is ~4.1 inches high which is ~380 pixels at 92 dpi
 To run Kivy and create an iPhone sized window on the PC based on inches:
 ~~~
 set KIVY_DPI=92
-set KIVY_METRICS_DENSITY=2
 python main.py --size 210x380
 ~~~
 
 To run Kivy and create an iPhone sized window on the PC based on pixels:
 ~~~
+set KIVY_DPI=326
 python main.py --size 750x1334
 ~~~
